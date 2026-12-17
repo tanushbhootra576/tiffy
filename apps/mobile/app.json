@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Tiffy",
+    "slug": "tiffy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "tiffy",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#FC8019"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.tiffy.campus"
+    },
+    "android": {
+      "package": "com.tiffy.campus",
+      "adaptiveIcon": {
+        "backgroundColor": "#FC8019"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-notifications"
+    ],
+    "extra": {
+      "tagline": "Your Campus. Your Food. Smarter.",
+      "disclaimer": "Concept demo. Swiggy Food, Instamart, payments and campus data are simulated. Not affiliated with or endorsed by Swiggy."
+    }
+  }
+}

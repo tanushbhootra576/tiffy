@@ -1,0 +1,26 @@
+{
+  "name": "tiffy",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Tiffy - Your Campus. Your Food. Smarter. Campus food ecosystem PWA: Mess Pulse voting, demand prediction, Smart Meal Windows, simulated Swiggy Food and Instamart ordering, Tiffy AI assistant and CampusDrop QR/OTP pickup.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "typescript": "^5.9.0",
+    "vite": "^8.2.0"
+  }
+}
